@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darshan Deepak Arugollu — Data Science Portfolio</title>
+  <meta name="description" content="Data Scientist | Python • SQL • Machine Learning • Causal Inference | Finance & Healthcare Analytics" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-slate-50 text-slate-900" style="font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;">
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#home" class="font-bold text-lg">Darshan Deepak</a>
+      <nav class="hidden md:flex gap-6">
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+      <a href="mailto:darshandeepak24@gmail.com" class="btn btn-primary">Hire Me</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative">
+    <div class="mx-auto max-w-6xl px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">
+          Data Scientist <span class="text-indigo-600">|</span>
+          Python • SQL • Machine Learning • Causal Inference
+        </h1>
+        <p class="mt-5 text-lg text-slate-700">
+          M.S. in Data Science @ Rutgers. I build predictive & causal models for
+          <span class="font-semibold">finance</span> (credit risk), <span class="font-semibold">healthcare</span> (readmission & clinical NLP),
+          and <span class="font-semibold">marketing</span> (ad optimization).
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a target="_blank" class="btn btn-secondary" href="https://www.linkedin.com/in/darshan-deepak-arugollu-73b9811a6/">LinkedIn</a>
+          <a target="_blank" class="btn btn-secondary" href="https://github.com/Darshan-Deepak">GitHub</a>
+          <a class="btn btn-ghost" href="#projects">See Projects ↓</a>
+        </div>
+        <ul class="mt-6 grid grid-cols-2 gap-3 text-sm text-slate-700">
+          <li class="badge">Python</li>
+          <li class="badge">SQL</li>
+          <li class="badge">Scikit-learn</li>
+          <li class="badge">EconML</li>
+          <li class="badge">NLP (Transformers)</li>
+          <li class="badge">Tableau & Excel</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl bg-gradient-to-br from-indigo-50 to-sky-50 p-4 border border-slate-200">
+        <img src="assets/banner_linkedin.png" alt="Banner" class="rounded-xl w-full h-auto object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-16 md:py-24 bg-white border-t border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-end justify-between mb-8">
+        <h2 class="section-title">Featured Projects</h2>
+        <a target="_blank" href="https://github.com/Darshan-Deepak" class="text-indigo-600 hover:underline font-medium">View all on GitHub →</a>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Project Card 1 -->
+        <article class="card">
+          <img class="card-media" src="assets/thumb_ads.png" alt="Real-Time Causal Ads Optimization">
+          <div class="p-5">
+            <h3 class="card-title">Real-Time Causal Ads Optimization</h3>
+            <p class="card-text">
+              Full-stack ad analytics (Spring Boot + PostgreSQL) with CausalForestDML.
+              Delivered <strong>+2.35% lift</strong> and visualized ATE/HTE across demographics for smarter targeting.
+            </p>
+            <div class="chips">
+              <span>Python</span><span>SQL</span><span>EconML</span><span>Spring Boot</span><span>PostgreSQL</span>
+            </div>
+            <div class="mt-4 flex gap-3">
+              <a target="_blank" class="btn btn-primary" href="https://github.com/Darshan-Deepak/Ads-Optimization-CTR-Conversions">Repo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="card">
+          <img class="card-media" src="assets/thumb_readmission.png" alt="Patient Readmission Prediction">
+          <div class="p-5">
+            <h3 class="card-title">Patient Readmission Prediction</h3>
+            <p class="card-text">
+              Predicted 30-day readmissions; handled imbalance with SMOTE; boosted recall from
+              <strong>2% → 53%</strong> using ensemble models.
+            </p>
+            <div class="chips">
+              <span>Python</span><span>Scikit-learn</span><span>SMOTE</span><span>Ensembles</span>
+            </div>
+            <div class="mt-4 flex gap-3">
+              <a target="_blank" class="btn btn-primary" href="https://github.com/Darshan-Deepak/Patient-Readmission-Prediction">Repo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="card">
+          <img class="card-media" src="assets/thumb_meditrack.png" alt="Medi-Track-GPT">
+          <div class="p-5">
+            <h3 class="card-title">Medi-Track-GPT (Healthcare NLP)</h3>
+            <p class="card-text">
+              Fine-tuned BioBERT on discharge summaries for triage risk levels (Low/Moderate/High) with a Streamlit UI.
+            </p>
+            <div class="chips">
+              <span>Python</span><span>NLP</span><span>BioBERT</span><span>Transformers</span><span>Streamlit</span>
+            </div>
+            <div class="mt-4 flex gap-3">
+              <a target="_blank" class="btn btn-primary" href="https://github.com/Darshan-Deepak/Medi-Track-GPT">Repo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="section-title mb-8">Experience</h2>
+      <div class="space-y-6">
+        <div class="exp-item">
+          <h3 class="exp-role">Graduate Data Science Projects — Rutgers University</h3>
+          <p class="exp-dates">Sep 2023 – Present</p>
+          <ul class="list-disc ml-6 mt-2 text-slate-700">
+            <li>Applied <strong>causal ML (CausalForestDML)</strong> to deliver <strong>+2.35% ad lift</strong> in a real-time analytics system.</li>
+            <li>Improved readmission recall from <strong>2% → 53%</strong> via SMOTE + ensemble models on imbalanced clinical data.</li>
+            <li>Built an NLP app (Streamlit) by fine-tuning <strong>BioBERT</strong> for triage risk classification.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <h3 class="exp-role">Data Operations Volunteer — Rutgers–Camden Food Pantry</h3>
+          <p class="exp-dates">Sep 2023 – May 2025</p>
+          <p class="text-slate-700">Designed Excel-based inventory tracking for stock levels & expiry, reducing discrepancies and improving flow.</p>
+        </div>
+
+        <div class="exp-item">
+          <h3 class="exp-role">Data Science Intern — Let’s Grow More</h3>
+          <p class="exp-dates">Jan – Mar 2023</p>
+          <p class="text-slate-700">Delivered 97% accuracy in Iris classification; EDA on 180k+ terrorism dataset; OpenCV image-to-sketch pipeline.</p>
+        </div>
+
+        <div class="exp-item">
+          <h3 class="exp-role">Data Science & Analytics Intern — The Sparks Foundation</h3>
+          <p class="exp-dates">Oct – Nov 2022</p>
+          <p class="text-slate-700">K-means clustering with elbow method; visualized species differentiation.</p>
+        </div>
+
+        <div class="exp-item">
+          <h3 class="exp-role">Web Development Intern — Rhym Technologies LLP</h3>
+          <p class="exp-dates">Jun – Jul 2022</p>
+          <p class="text-slate-700">Led a 3-person team to ship a FastAPI–MySQL app; improved speed & functionality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-16 md:py-24 bg-white border-t border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-start">
+      <div>
+        <h2 class="section-title mb-4">About</h2>
+        <p class="text-slate-700 leading-7">
+          I'm a Data Science graduate student at Rutgers University with hands-on experience in predictive modeling,
+          causal inference, and real-time analytics. My projects span finance (credit risk), healthcare (readmission & clinical NLP),
+          and marketing (ad optimization). I enjoy building reliable data pipelines and interpretable models that drive decisions.
+        </p>
+        <p class="text-slate-700 leading-7 mt-4">
+          Tools I use daily: Python, SQL, scikit-learn, Pandas, EconML, Transformers, Tableau/Excel, and Git.
+        </p>
+      </div>
+      <div class="rounded-2xl p-6 bg-gradient-to-br from-slate-50 to-white border border-slate-200">
+        <h3 class="font-semibold text-slate-800">Highlights</h3>
+        <ul class="mt-3 space-y-2 text-slate-700">
+          <li>📈 +2.35% ad-lift via Causal ML</li>
+          <li>🏥 Readmission recall improved to 53%</li>
+          <li>🧠 BioBERT fine-tuning for clinical NLP</li>
+          <li>🛢️ Strong SQL & dashboarding</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="section-title mb-6">Contact</h2>
+      <p class="text-slate-700">Open to Data Science / Analytics roles in finance, healthcare, and tech.</p>
+      <div class="mt-4 flex gap-3">
+        <a class="btn btn-secondary" target="_blank" href="mailto:darshandeepak24@gmail.com">Email</a>
+        <a class="btn btn-secondary" target="_blank" href="https://www.linkedin.com/in/darshan-deepak-arugollu-73b9811a6/">LinkedIn</a>
+        <a class="btn btn-secondary" target="_blank" href="https://github.com/Darshan-Deepak">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-8 border-t border-slate-200 text-center text-sm text-slate-500">
+    © <span id="year"></span> Darshan Deepak Arugollu — Built with HTML + Tailwind
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
